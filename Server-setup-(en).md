@@ -209,3 +209,28 @@ Dans le répertoire racine du projet:
 ```bash
 $ bundle exec puma -e production -b unix:///tmp/kyu_api.sock
 ```
+
+
+
+
+
+Tutorial : [lien](http://luugiathuy.com/2014/11/setup-nginx-puma-on-ubuntu/)
+
+Lancer Puma en daemon :
+
+```bash
+$ cd /var/www/dot_api
+$ bundle exec puma -e production -d -b unix:///tmp/dot_api.sock
+```
+
+Vérifier que Puma tourne :
+
+```bash
+$ ps -aux | grep puma
+```
+
+Stopper Puma :
+
+```bash
+$ kill -s SIGTERM `cat /tmp/puma.pid`
+```
