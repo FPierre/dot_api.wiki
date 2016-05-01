@@ -2,9 +2,9 @@
 
 Ubuntu Desktop 14.04 LTS
 
-# Packages
+[Download here](http://www.ubuntu.com/download/desktop)
 
-## Required packages
+# Packages
 
 ```bash
 $ sudo add-apt-repository ppa:git-core/ppa
@@ -12,18 +12,18 @@ $ sudo apt-get update
 $ sudo apt-get install git openssh curl emacs24 mariadb-server libmysqlclient-dev nodejs nginx php5-fpm php5-mysql phpmyadmin
 ```
 
-During the installation, some information will be prompted. Hit TAB to bypass web server choice.
+During the PhpMyAdmin installation process, some information will be prompted. Hit TAB to bypass web server choice.
 
-## Git
+# Git
 
-Configure Git:
+Configure:
 
 ```bash
 $ git config --global user.name "FPierre"
 $ git config --global user.email "pflauder@gmail.com"
 ```
 
-Create RSA key in order to work with Github:
+Create RSA key to work with Github:
 
 ```bash
 $ ssh-keygen -t rsa -b 4096 -C "pflauder@gmail.com"
@@ -32,7 +32,7 @@ $ cat ~/.ssh/id_rsa.pub
 
 Copy and paste the result [here](https://github.com/settings/ssh)
 
-# Configuration
+# Web settings
 
 Change user:group of web folder (created by Apache during PhpMyAdmin installation):
 
@@ -40,11 +40,13 @@ Change user:group of web folder (created by Apache during PhpMyAdmin installatio
 $ sudo chown pierre:pierre /var/www
 ```
 
-## PHP Processor:
+# PHP Processor
 
 ```bash
 $ sudo nano /etc/php5/fpm/php.ini
 ```
+
+Configure:
 
 ```ini
 // /etc/php5/fpm/php.ini
@@ -56,7 +58,7 @@ cgi.fix_pathinfo=0
 // ...
 ```
 
-## Links PhpMyAdmin to Nginx
+# PhpMyAdmin and Nginx
 
 ```bash
 $ sudo ln -s /usr/share/phpmyadmin /var/www/html
@@ -64,7 +66,7 @@ $ sudo php5enmod mcrypt
 $ sudo service php5-fpm restart
 ```
 
-## Update the default vHost in this folder
+Update the default vHost in this folder:
 
 ```bash
 $ sudo nano /etc/nginx/sites-available/default
