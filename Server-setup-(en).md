@@ -1,12 +1,10 @@
-# Server setup
-
-## OS
+# OS
 
 Ubuntu Desktop 14.04 LTS
 
-## Packages
+# Packages
 
-### Required packages
+## Required packages
 
 ```bash
 $ sudo add-apt-repository ppa:git-core/ppa
@@ -16,7 +14,7 @@ $ sudo apt-get install git openssh curl emacs24 mariadb-server libmysqlclient-de
 
 During the installation, some information will be prompted. Hit TAB to bypass web server choice.
 
-### Git
+## Git
 
 Configure Git:
 
@@ -34,7 +32,7 @@ $ cat ~/.ssh/id_rsa.pub
 
 Copy and paste the result [here](https://github.com/settings/ssh)
 
-## Configuration
+# Configuration
 
 Change user:group of web folder (created by Apache during PhpMyAdmin installation):
 
@@ -42,7 +40,7 @@ Change user:group of web folder (created by Apache during PhpMyAdmin installatio
 $ sudo chown pierre:pierre /var/www
 ```
 
-### PHP Processor:
+## PHP Processor:
 
 ```bash
 $ sudo nano /etc/php5/fpm/php.ini
@@ -58,7 +56,7 @@ cgi.fix_pathinfo=0
 // ...
 ```
 
-### Links PhpMyAdmin to Nginx
+## Links PhpMyAdmin to Nginx
 
 ```bash
 $ sudo ln -s /usr/share/phpmyadmin /var/www/html
@@ -66,7 +64,7 @@ $ sudo php5enmod mcrypt
 $ sudo service php5-fpm restart
 ```
 
-### Update the default vHost in this folder
+## Update the default vHost in this folder
 
 ```bash
 $ sudo nano /etc/nginx/sites-available/default
@@ -104,7 +102,7 @@ $ sudo service nginx restart
 
 It's possible to access to the PhpMyAdmin login page at: http://<domain_name>/phpmyadmin/index.php
 
-## Ruby on Rails
+# Ruby on Rails
 
 Install RVM:
 
@@ -146,7 +144,7 @@ Install the gems of the cloned project (depending on the Gemfile, it may take so
 $ bundle install
 ```
 
-## Nginx
+# Nginx
 
 Désactive server_tokens dans /etc/nginx/nginx.conf (affichage de la version de Nginx):   
 # server_tokens off;
