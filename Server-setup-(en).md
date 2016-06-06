@@ -237,6 +237,8 @@ $ kill -s SIGTERM `cat /tmp/puma.pid`
 
 # Sidekiq
 
+https://www.digitalocean.com/community/tutorials/how-to-configure-a-redis-cluster-on-ubuntu-14-04
+
 ```bash
 $ bundle exec sidekiq
 ```
