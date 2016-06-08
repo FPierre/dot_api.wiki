@@ -155,9 +155,15 @@ Désactive server_tokens dans /etc/nginx/nginx.conf (affichage de la version de 
 
 TODO : conf. définitive du vHost
 
+mkdir /var/www/dot_api/tmp/sockets
+mkdir /var/www/dot_api/tmp/pids
+touch /var/www/dot_api/tmp/sockets/puma.sock
+touch /var/www/dot_api/tmp/pids/puma.pid
+
 ```bash
 upstream dot_api_puma {
-  server unix:///tmp/dot_api.sock;
+  // server unix:///tmp/dot_api.sock;
+  server unix:///var/www/dot_api/tmp/sockets/puma.sock;
 }
 
 server {
