@@ -14,6 +14,11 @@ $ sudo apt-get install git openssh curl emacs24 mariadb-server libmysqlclient-de
 
 During the PhpMyAdmin installation process, some information will be prompted. Hit TAB to bypass web server choice.
 
+
+Install imagemagick (avatar generation)
+
+sudo apt-get install imagemagick -y
+
 # Git
 
 Configure:
