@@ -5,7 +5,7 @@ upstream dot_api_puma_cable {
 
 server {
   listen 80;
-  root /var/www/dot_api/public;
+  root [ROOT];
   server_name [SERVER_NAME];
 
   access_log /var/log/nginx/dot_api.access.log;
