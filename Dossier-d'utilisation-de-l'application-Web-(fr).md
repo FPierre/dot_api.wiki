@@ -10,8 +10,10 @@ Interagir avec SARAH et les écrans internes et externes par le biais d'une API
 
 Elle comporte deux parties principales :
 
-1. Les URLs permettant d'afficher les informations destinées aux écrans internes et externes
-2. Les URLs donnant accès aux fonctionnalités d'interactions avec SARAH et les écrans internes et externes
+1. Les URLs permettant d'afficher les informations destinées aux écrans internes et externes.
+2. Les URLs donnant accès aux fonctionnalités d'interactions avec SARAH et les écrans internes et externes.
+
+>  Dans la suite de ce document, ces URLs seront considérées comme étant l'application Web.
 
 ## Informations générales
 
@@ -19,6 +21,13 @@ L'application Web est [Responsive](https://fr.wikipedia.org/wiki/Site_web_adapta
 
 ### Droits et accès
 
+Les URLs permettant d'afficher les informations destinées aux écrans internes et externes ne sont pas soumises à des restrictions d'accès.
+
+Les URLs donnant accès aux fonctionnalités d'interactions avec SARAH et les écrans internes et externes
+
+L'application Web restreint l'accès selon deux règles :
+
+1.
 ### Menu de l'application
 
 Le menu est constitué des parties suivantes :
