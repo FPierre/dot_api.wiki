@@ -2,30 +2,32 @@
 
 ## But de l'application
 
-Interagir avec SARAH et les écrans internes et externes par le biais d'une API 
+Interagir avec SARAH et les écrans internes et externes par le biais d'une API.
 
 ## Principes de l'application
 
 Elle comporte deux parties principales :
 
-1. Les URLs permettant d'afficher les informations destinées aux écrans internes et externes.
-2. Les URLs donnant accès aux fonctionnalités d'interactions avec SARAH et les écrans internes et externes.
+### 1. La partie *écran*
 
->  Dans la suite de ce document, ces URLs seront considérées comme étant l'application Web.
+Affiche les informations destinées aux écrans internes et externes.
+
+### 2. La partie *application*
+
+Fonctionnalités d'interactions avec SARAH et les écrans internes et externes.
 
 ## Informations générales
 
-L'application Web est [Responsive](https://fr.wikipedia.org/wiki/Site_web_adaptatif), les affichages des différentes parties de l'application peuvent donc différer selon le média d'utilisation.
+L'application Web est [Responsive](https://fr.wikipedia.org/wiki/Site_web_adaptatif), les affichages des différentes parties de l'application peuvent donc différer selon le support d'utilisation.
+
+Par ailleurs, la partie *écran* de l'application n'est pas destinée à un affichage mobile (optimisée pour les grands écrans seulement).
 
 ### Droits et accès
 
-Les URLs permettant d'afficher les informations destinées aux écrans internes et externes ne sont pas soumises à des restrictions d'accès.
+La partie *écran* n'est pas soumise à des restrictions d'accès.
 
-Les URLs donnant accès aux fonctionnalités d'interactions avec SARAH et les écrans internes et externes
+La partie *application* est soumise à des restrictions d'accès.
 
-L'application Web restreint l'accès selon deux règles :
-
-1.
 ### Menu de l'application
 
 Le menu est constitué des parties suivantes :
@@ -44,12 +46,36 @@ Le menu est constitué des parties suivantes :
 
 ### Liées aux utilisateurs
 
+#### Affichage
+
+#### Création
+
+#### Mise à jour
+
+#### Suppression
+
 ### Liées aux Raspberry Pi
+
+#### Affichage
+
+#### Création
+
+#### Mise à jour
+
+#### Suppression
 
 ### Liées au serveur de reconnaissance vocale SARAH
 
+#### Affichage
+
+#### Mise à jour
+
+### Liées aux mémos
+
+#### Affichage
+
+#### Création
+
+#### Suppression
+
 ### Liées aux options
-
-### Mémos
-
-### Options
