@@ -46,13 +46,13 @@ Le menu est constitué des parties suivantes :
 
 ### Liées aux utilisateurs
 
-Bouton *Utilisateurs* du menu
+Déclenchement : bouton *Utilisateurs* du menu
 
 #### Affichage
 
 #### Création
 
-Bouton + sur la vue des utilisateurs
+Déclenchement : bouton + sur la vue des utilisateurs
 
 #### Mise à jour
 
@@ -60,13 +60,13 @@ Bouton + sur la vue des utilisateurs
 
 ### Liées aux Raspberry Pi
 
-Bouton *Raspberry* du menu
+Déclenchement : bouton *Raspberry* du menu
 
 #### Affichage
 
 #### Création
 
-Bouton + sur la vue des utilisateurs
+Déclenchement : bouton + sur la vue des utilisateurs
 
 #### Mise à jour
 
@@ -74,7 +74,7 @@ Bouton + sur la vue des utilisateurs
 
 ### Liées au serveur de reconnaissance vocale SARAH
 
-Bouton *?* du menu
+Déclenchement : bouton *?* du menu
 
 #### Affichage
 
@@ -82,13 +82,13 @@ Bouton *?* du menu
 
 ### Liées aux mémos
 
-Bouton *Mémos* du menu
+Déclenchement : Bouton *Mémos* du menu
 
 #### Affichage
 
 #### Création
 
-Bouton + sur la vue des utilisateurs
+Déclenchement : bouton + sur la vue des utilisateurs
 
 #### Suppression
 
