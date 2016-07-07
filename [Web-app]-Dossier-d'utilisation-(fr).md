@@ -56,7 +56,11 @@ Déclenchement : bouton + sur la vue des utilisateurs
 
 #### Mise à jour
 
+Déclenchement : touché court sur un utilisateur
+
 #### Suppression
+
+Déclenchements : touché long sur un utilisateur ou bouton "supprimer" sur la vue de modification d'un utilisateur
 
 ### Liées aux Raspberry Pi
 
@@ -66,19 +70,27 @@ Déclenchement : bouton *Raspberry* du menu
 
 #### Création
 
-Déclenchement : bouton + sur la vue des utilisateurs
+Déclenchement : bouton + sur la vue des Raspberry
 
 #### Mise à jour
 
+Déclenchement : touché court sur un Raspberry
+
 #### Suppression
 
+Déclenchements : touché long sur un Raspberry ou bouton "supprimer" sur la vue de modification d'un Raspberry
+
 ### Liées au serveur de reconnaissance vocale SARAH
+
+Le serveur d'hébergement de la reconnaissance vocale SARAH est unique dans l'application. Il n'a pas vocation à être présent plusieurs fois dans l'architecture actuelle du projet. Il ne peut donc être crée ou supprimé depuis l'application Web.
 
 Déclenchement : bouton *?* du menu
 
 #### Affichage
 
 #### Mise à jour
+
+Déclenchement : touché court sur le serveur
 
 ### Liées aux mémos
 
