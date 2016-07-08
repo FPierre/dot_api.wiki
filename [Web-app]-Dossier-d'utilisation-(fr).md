@@ -50,6 +50,14 @@ Déclenchement : bouton *Utilisateurs* du menu
 
 #### Affichage
 
+Données affichées :
+
+* Nom
+* Prénom
+* Si l'utilisateur est approuvé
+* Si l'utilisateur est administrateur de l'application
+* Date de création de l'utilisateur
+
 #### Création
 
 Déclenchement : bouton + sur la vue des utilisateurs
@@ -67,6 +75,14 @@ Déclenchements : touché long sur un utilisateur ou bouton "supprimer" sur la v
 Déclenchement : bouton *Raspberry* du menu
 
 #### Affichage
+
+Données affichées :
+
+* Nom
+* Adresse IP
+* Adresse MAC
+* Port de l'API
+* Si le Raspberry est "Maitre", c'est à dire qu'il dirige l'allumage des LEDs des portes via les Arduinos
 
 #### Création
 
