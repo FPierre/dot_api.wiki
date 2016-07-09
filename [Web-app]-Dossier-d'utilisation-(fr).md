@@ -22,13 +22,13 @@ L'application Web est [Responsive](https://fr.wikipedia.org/wiki/Site_web_adapta
 
 Par ailleurs, la partie *écran* de l'application n'est pas destinée à un affichage mobile (optimisée pour les grands écrans seulement).
 
-### Droits et accès
+### Droits et accès
 
 La partie *écran* n'est pas soumise à des restrictions d'accès.
 
 La partie *application* est soumise à des restrictions d'accès.
 
-### Menu de l'application
+### Menu de l'application
 
 Le menu est constitué des parties suivantes :
 
@@ -42,7 +42,7 @@ Le menu est constitué des parties suivantes :
 * Crédit du projet DOT
 * Bouton de déconnexion de l'application Web
 
-## Fonctionnalités
+## Fonctionnalités
 
 ### Liées aux utilisateurs
 
@@ -81,7 +81,7 @@ Données affichées :
 * Nom
 * Adresse IP
 * Adresse MAC
-* Port de l'API
+* Port de son API
 * Si le Raspberry est "Maitre", c'est à dire qu'il dirige l'allumage des LEDs des portes via les Arduinos
 
 #### Création
@@ -104,6 +104,12 @@ Déclenchement : bouton *?* du menu
 
 #### Affichage
 
+Données affichées :
+
+* Adresse IP
+* Adresse MAC
+* Port de son API
+
 #### Mise à jour
 
 Déclenchement : touché court sur le serveur
@@ -113,6 +119,12 @@ Déclenchement : touché court sur le serveur
 Déclenchement : Bouton *Mémos* du menu
 
 #### Affichage
+
+Données affichées :
+
+* Titre si présent
+* Nom et prénom de l'utilisateur qui l'a crée
+* Date approximtive de l'affichage
 
 #### Création
 
