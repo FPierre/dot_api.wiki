@@ -43,7 +43,7 @@ Le menu est constitué des parties suivantes :
 
 ### A. Liées aux utilisateurs
 
-Accès :  dans le menu
+Accès : bouton **Utilisateur** du menu
 
 Liste des utilisateurs enregistrés dans l'API.
 
@@ -69,6 +69,17 @@ Accès : `users/sign_up`
 
 Une fois la création effectuée, le nouvel utilisateur doit se faire approuver par un adminstrateur de l'application. Si ce nouvel utilisateur tente de se connecter sans être approuvé, il sera redirigé vers la partie *écran* de l'application.
 
+Champs du formulaire de la création
+
+| Nom            | Remarque    |
+| -------------- | ----------- |
+| Prénom         | obligatoire |
+| Nom            | obligatoire |
+| Email          | obligatoire |
+| Mot de passe   | obligatoire |
+| Approuvé       | |
+| Administrateur | |
+
 #### Mise à jour
 
 Accès : touché court sur un utilisateur
@@ -79,7 +90,7 @@ Accèss : touché long sur un utilisateur ou bouton "supprimer" sur la vue de mo
 
 ### B. Liées aux Raspberry Pi
 
-Accès : bouton *Raspberry* du menu
+Accès : bouton **Raspberry** du menu
 
 #### Affichage
 
@@ -107,7 +118,7 @@ Accèss : touché long sur un Raspberry ou bouton "supprimer" sur la vue de modi
 
 Le serveur d'hébergement de la reconnaissance vocale SARAH est unique dans l'application. Il n'a pas vocation à être présent plusieurs fois dans l'architecture actuelle du projet. Il ne peut donc être crée ou supprimé depuis l'application Web.
 
-Accès : bouton *?* du menu
+Accès : bouton **?** du menu
 
 #### Affichage
 
@@ -123,7 +134,7 @@ Accès : touché court sur le serveur
 
 ### D. Liées aux mémos
 
-Accès : Bouton *Mémos* du menu
+Accès : Bouton **Mémos** du menu
 
 #### Affichage
 
