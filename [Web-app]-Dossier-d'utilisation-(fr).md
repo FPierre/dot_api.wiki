@@ -21,20 +21,20 @@ Par ailleurs, la partie *écran* de l'application n'est pas destinée à un affi
 
 La partie *écran* n'est pas soumise à des restrictions d'accès.
 
-La partie *application* est soumise à des restrictions d'accès. Un utilisateur y accède par la connexion ou par son enregistrement
+La partie *application* est soumise à des restrictions d'accès. Un utilisateur y accède par le formulaire de connexion ou le fromulaire d'enrenregistrement.
 
 ### Menu de l'application
 
 Le menu est constitué des parties suivantes :
 
 * Informations de l'utilisateur connecté
-* Liste des utilisateurs enregistrés dans l'API
-* Liste des Raspberry Pi enregistrés dans l'API
-* Serveur de reconnaissance vocale SARAH
-* Liste des mémos enregistrés dans l'API
-* Liste des commandes vocales disponibles pour les interactions avec SARAH
-* Options de comportements de SARAH et des écrans internes et externes
-* Crédit du projet DOT
+* Section utilisateurs
+* Section Raspberry Pi
+* Section reconnaissance vocale SARAH
+* Section mémos
+* Section commandes vocales disponibles pour les interactions avec SARAH
+* Section options de comportements de SARAH et des écrans internes et externes
+* Section crédit du projet DOT
 * Bouton de déconnexion de l'application Web
 
 ## IV. Fonctionnalités
@@ -42,6 +42,8 @@ Le menu est constitué des parties suivantes :
 ### A. Liées aux utilisateurs
 
 Accès : bouton *Utilisateurs* du menu
+
+Liste des utilisateurs enregistrés dans l'API.
 
 #### Affichage
 
@@ -55,13 +57,13 @@ Données affichées :
 
 #### Création
 
-Par un utiliateur connecté :
+Par un utilisateur connecté :
 
 Accès : ![](https://github.com/FPierre/dot_api/blob/master/public/documentation/images/add_btn_small.png) sur la vue des utilisateurs
 
-Par le formulaire d'enregistrement à l'application :
+Par le formulaire d'enregistrement de l'application :
 
-
+Accès : `users/sign_up`
 
 #### Mise à jour
 
