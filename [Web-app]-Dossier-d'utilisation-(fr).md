@@ -1,22 +1,17 @@
 # Dossier d'utilisation de l'application Web
 
-## But de l'application
+## I. But de l'application
 
 Interagir avec SARAH et les écrans internes et externes par le biais d'une API.
 
-## Principes de l'application
+## II. Principes de l'application
 
 Elle comporte deux parties principales :
 
-### 1. La partie *écran*
+1. La partie *écran* : affiche les informations destinées aux écrans internes et externes.
+2. La partie *application* : fonctionnalités d'interactions avec SARAH et les écrans internes et externes.
 
-Affiche les informations destinées aux écrans internes et externes.
-
-### 2. La partie *application*
-
-Fonctionnalités d'interactions avec SARAH et les écrans internes et externes.
-
-## Informations générales
+## III. Informations générales
 
 L'application Web est [Responsive](https://fr.wikipedia.org/wiki/Site_web_adaptatif), les affichages des différentes parties de l'application peuvent donc différer selon le support d'utilisation.
 
@@ -42,9 +37,9 @@ Le menu est constitué des parties suivantes :
 * Crédit du projet DOT
 * Bouton de déconnexion de l'application Web
 
-## Fonctionnalités
+## IV. Fonctionnalités
 
-### Liées aux utilisateurs
+### A. Liées aux utilisateurs
 
 Déclenchement : bouton *Utilisateurs* du menu
 
@@ -70,7 +65,7 @@ Déclenchement : touché court sur un utilisateur
 
 Déclenchements : touché long sur un utilisateur ou bouton "supprimer" sur la vue de modification d'un utilisateur
 
-### Liées aux Raspberry Pi
+### B. Liées aux Raspberry Pi
 
 Déclenchement : bouton *Raspberry* du menu
 
@@ -96,7 +91,7 @@ Déclenchement : touché court sur un Raspberry
 
 Déclenchements : touché long sur un Raspberry ou bouton "supprimer" sur la vue de modification d'un Raspberry
 
-### Liées au serveur de reconnaissance vocale SARAH
+### C. Liées au serveur de reconnaissance vocale SARAH
 
 Le serveur d'hébergement de la reconnaissance vocale SARAH est unique dans l'application. Il n'a pas vocation à être présent plusieurs fois dans l'architecture actuelle du projet. Il ne peut donc être crée ou supprimé depuis l'application Web.
 
@@ -114,7 +109,7 @@ Données affichées :
 
 Déclenchement : touché court sur le serveur
 
-### Liées aux mémos
+### D. Liées aux mémos
 
 Déclenchement : Bouton *Mémos* du menu
 
@@ -132,4 +127,4 @@ Déclenchement : ![](https://github.com/FPierre/dot_api/blob/master/public/docum
 
 #### Suppression
 
-### Liées aux options
+### D. Liées aux options
