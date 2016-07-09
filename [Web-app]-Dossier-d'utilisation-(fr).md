@@ -60,7 +60,7 @@ Données affichées :
 
 #### Création
 
-Déclenchement : bouton + sur la vue des utilisateurs
+Déclenchement : ![](https://github.com/FPierre/dot_api/blob/master/public/documentation/images/add_btn_small.png) sur la vue des utilisateurs
 
 #### Mise à jour
 
@@ -86,7 +86,7 @@ Données affichées :
 
 #### Création
 
-Déclenchement : bouton + sur la vue des Raspberry
+Déclenchement : ![](https://github.com/FPierre/dot_api/blob/master/public/documentation/images/add_btn_small.png) sur la vue des Raspberry Pi
 
 #### Mise à jour
 
@@ -116,7 +116,7 @@ Déclenchement : Bouton *Mémos* du menu
 
 #### Création
 
-Déclenchement : bouton + sur la vue des utilisateurs
+Déclenchement : ![](https://github.com/FPierre/dot_api/blob/master/public/documentation/images/add_btn_small.png) sur la vue des mémos
 
 #### Suppression
 
