@@ -25,6 +25,8 @@ La partie *application* est soumise à des restrictions d'accès. Un utilisateur
 
 ### Menu de l'application
 
+![](https://github.com/FPierre/dot_api/blob/master/public/documentation/images/menu_large.png)
+
 Le menu est constitué des parties suivantes :
 
 * Informations de l'utilisateur connecté
@@ -41,7 +43,7 @@ Le menu est constitué des parties suivantes :
 
 ### A. Liées aux utilisateurs
 
-Accès : bouton *Utilisateurs* du menu
+Accès :  dans le menu
 
 Liste des utilisateurs enregistrés dans l'API.
 
