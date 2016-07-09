@@ -21,7 +21,7 @@ Par ailleurs, la partie *écran* de l'application n'est pas destinée à un affi
 
 La partie *écran* n'est pas soumise à des restrictions d'accès.
 
-La partie *application* est soumise à des restrictions d'accès.
+La partie *application* est soumise à des restrictions d'accès. Un utilisateur y accède par la connexion ou par son enregistrement
 
 ### Menu de l'application
 
@@ -41,7 +41,7 @@ Le menu est constitué des parties suivantes :
 
 ### A. Liées aux utilisateurs
 
-Déclenchement : bouton *Utilisateurs* du menu
+Accès : bouton *Utilisateurs* du menu
 
 #### Affichage
 
@@ -55,19 +55,25 @@ Données affichées :
 
 #### Création
 
-Déclenchement : ![](https://github.com/FPierre/dot_api/blob/master/public/documentation/images/add_btn_small.png) sur la vue des utilisateurs
+Par un utiliateur connecté :
+
+Accès : ![](https://github.com/FPierre/dot_api/blob/master/public/documentation/images/add_btn_small.png) sur la vue des utilisateurs
+
+Par le formulaire d'enregistrement à l'application :
+
+
 
 #### Mise à jour
 
-Déclenchement : touché court sur un utilisateur
+Accès : touché court sur un utilisateur
 
 #### Suppression
 
-Déclenchements : touché long sur un utilisateur ou bouton "supprimer" sur la vue de modification d'un utilisateur
+Accèss : touché long sur un utilisateur ou bouton "supprimer" sur la vue de modification d'un utilisateur
 
 ### B. Liées aux Raspberry Pi
 
-Déclenchement : bouton *Raspberry* du menu
+Accès : bouton *Raspberry* du menu
 
 #### Affichage
 
@@ -81,21 +87,21 @@ Données affichées :
 
 #### Création
 
-Déclenchement : ![](https://github.com/FPierre/dot_api/blob/master/public/documentation/images/add_btn_small.png) sur la vue des Raspberry Pi
+Accès : ![](https://github.com/FPierre/dot_api/blob/master/public/documentation/images/add_btn_small.png) sur la vue des Raspberry Pi
 
 #### Mise à jour
 
-Déclenchement : touché court sur un Raspberry
+Accès : touché court sur un Raspberry
 
 #### Suppression
 
-Déclenchements : touché long sur un Raspberry ou bouton "supprimer" sur la vue de modification d'un Raspberry
+Accèss : touché long sur un Raspberry ou bouton "supprimer" sur la vue de modification d'un Raspberry
 
 ### C. Liées au serveur de reconnaissance vocale SARAH
 
 Le serveur d'hébergement de la reconnaissance vocale SARAH est unique dans l'application. Il n'a pas vocation à être présent plusieurs fois dans l'architecture actuelle du projet. Il ne peut donc être crée ou supprimé depuis l'application Web.
 
-Déclenchement : bouton *?* du menu
+Accès : bouton *?* du menu
 
 #### Affichage
 
@@ -107,11 +113,11 @@ Données affichées :
 
 #### Mise à jour
 
-Déclenchement : touché court sur le serveur
+Accès : touché court sur le serveur
 
 ### D. Liées aux mémos
 
-Déclenchement : Bouton *Mémos* du menu
+Accès : Bouton *Mémos* du menu
 
 #### Affichage
 
@@ -123,7 +129,7 @@ Données affichées :
 
 #### Création
 
-Déclenchement : ![](https://github.com/FPierre/dot_api/blob/master/public/documentation/images/add_btn_small.png) sur la vue des mémos
+Accès : ![](https://github.com/FPierre/dot_api/blob/master/public/documentation/images/add_btn_small.png) sur la vue des mémos
 
 #### Suppression
 
