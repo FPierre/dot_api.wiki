@@ -65,6 +65,8 @@ Par le formulaire d'enregistrement de l'application :
 
 Accès : `users/sign_up`
 
+Une fois la création effectuée, le nouvel utilisateur doit se faire approuver par un adminstrateur de l'application. Si ce nouvel utilisateur tente de se connecter sans être approuvé, il sera redirigé vers la partie *écran* de l'application.
+
 #### Mise à jour
 
 Accès : touché court sur un utilisateur
