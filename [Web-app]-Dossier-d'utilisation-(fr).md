@@ -113,7 +113,7 @@ Données affichées :
 
 #### Création
 
-> Droits : utilisateur et administrateur
+> Droits : utilisateur administrateur
 
 Par un utilisateur connecté :
 
