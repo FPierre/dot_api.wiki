@@ -249,22 +249,10 @@ Accès : ![](https://github.com/FPierre/dot_api/blob/master/public/documentation
 
 > Droits : utilisateur approuvé et administrateur
 
-* Activer SARAH : active ou désactive la reconnaissance vocale SARAH
-
-![](https://github.com/FPierre/dot_api/blob/master/public/documentation/images/settings_sarah_large.png)
-
-* Activer Twitter : active ou désactive l'affichage des mémos de Twitter sur la partie écran de l'application
-
-![](https://github.com/FPierre/dot_api/blob/master/public/documentation/images/settings_twitter_large.png)
-
-* Activer mémos : active ou désactive l'affichage des mémos sur la partie écran dans l'application
-
-![](https://github.com/FPierre/dot_api/blob/master/public/documentation/images/settings_memos_large.png)
-
-* Salle de travail occupée : active ou désactive le mode
-
-![](https://github.com/FPierre/dot_api/blob/master/public/documentation/images/settings_salle_large.png)
-
-* Activer mode client : active ou désactive le mode client pour les écrans externes
-
-![](https://github.com/FPierre/dot_api/blob/master/public/documentation/images/setting_screen_mode_large.png)
+| Action          | Description                                        | Capture d'écran                |
+| --------------- |----------------------------------------------------| -----------------------------  |
+| Activer SARAH | active ou désactive la reconnaissance vocale SARAH | ![](https://github.com/FPierre/dot_api/blob/master/public/documentation/images/settings_sarah_large.png) |
+| Activer Twitter | active ou désactive l'affichage des mémos de Twitter sur la partie écran de l'application | ![](https://github.com/FPierre/dot_api/blob/master/public/documentation/images/settings_twitter_large.png)
+| Activer mémos | active ou désactive l'affichage des mémos sur la partie écran dans l'application | ![](https://github.com/FPierre/dot_api/blob/master/public/documentation/images/settings_memos_large.png)
+| Salle de travail occupée | active ou désactive le mode | ![](https://github.com/FPierre/dot_api/blob/master/public/documentation/images/settings_salle_large.png)
+| Activer mode client | active ou désactive le mode client pour les écrans externes | ![](https://github.com/FPierre/dot_api/blob/master/public/documentation/images/settings_screen_mode_large.png)
