@@ -21,11 +21,11 @@
 
 Zone haut-gauche de l'écran, qui affiche une carte centrée sur la position des locaux de l'entreprise itnovem.
 
-#### Demande d'itinéraire
-
 ### 2. Liées aux mémos
 
 Zone haut-droite de l'écran, vide par défaut.
+
+Les mémos de priorité basse (2 et 3) sont affichés dans cette zone.
 
 #### Affichage des mémos
 
@@ -101,6 +101,8 @@ Liste des utilisateurs enregistrés dans l'API.
 
 #### Affichage
 
+> Droits : utilisateur approuvé et administrateur
+
 Données affichées :
 
 * Nom
@@ -110,6 +112,8 @@ Données affichées :
 * Date de création de l'utilisateur
 
 #### Création
+
+> Droits : utilisateur et administrateur
 
 Par un utilisateur connecté :
 
@@ -123,9 +127,16 @@ Une fois la création effectuée, le nouvel utilisateur doit se faire approuver 
 
 #### Mise à jour
 
+> Droits : utilisateur approuvé et administrateur
+
 Accès : touché court sur un utilisateur
 
+* Un utilisateur approuvé ne peut que modifier ses propres informations
+* Un utilisateur administrateur peut modifier les informations de tous les autres utilisateurs
+
 #### Suppression
+
+> Droits : utilisateur administrateur
 
 Accès : touché long sur un utilisateur ou bouton "supprimer" sur la vue de modification d'un utilisateur
 
@@ -145,6 +156,8 @@ Champs des formulaires de création et de modification :
 
 #### Affichage
 
+> Droits : utilisateur approuvé et administrateur
+
 Données affichées :
 
 * Nom
@@ -155,13 +168,19 @@ Données affichées :
 
 #### Création
 
+> Droits : utilisateur administrateur
+
 Accès : ![](https://github.com/FPierre/dot_api/blob/master/public/documentation/images/add_btn_small.png) sur la vue des Raspberry Pi
 
 #### Mise à jour
 
+> Droits : utilisateur approuvé et administrateur
+
 Accès : touché court sur un Raspberry
 
 #### Suppression
+
+> Droits : utilisateur administrateur
 
 Accès : touché long sur un Raspberry ou bouton "supprimer" sur la vue de modification d'un Raspberry
 
@@ -181,6 +200,8 @@ Champs du formulaire de modification :
 
 #### Affichage
 
+> Droits : utilisateur approuvé et administrateur
+
 Données affichées :
 
 * Adresse IP
@@ -188,6 +209,8 @@ Données affichées :
 * Port de son API
 
 #### Mise à jour
+
+> Droits : utilisateur approuvé et administrateur
 
 Accès : touché court sur le serveur
 
@@ -202,6 +225,8 @@ Accès : Bouton **Mémos** du menu
 
 #### Affichage
 
+> Droits : utilisateur approuvé et administrateur
+
 Données affichées :
 
 * Titre si présent
@@ -210,11 +235,17 @@ Données affichées :
 
 #### Création
 
+> Droits : utilisateur approuvé et administrateur
+
 Accès : ![](https://github.com/FPierre/dot_api/blob/master/public/documentation/images/add_btn_small.png) sur la vue des mémos
 
 #### Suppression
 
+> Droits : utilisateur approuvé et administrateur
+
 ### E. Liées aux paramètres
+
+> Droits : utilisateur approuvé et administrateur
 
 * Activer SARAH : active ou désactive la reconnaissance vocale SARAH
 * Activer Twitter : active ou désactive l'affichage des mémos de Twitter sur la partie écran de l'application
