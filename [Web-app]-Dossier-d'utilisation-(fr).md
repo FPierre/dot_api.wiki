@@ -73,6 +73,17 @@ Le menu est constitué des sections suivantes :
 * Un nouvel utilisateur doit être approuvé par un administrateur pour accéder à l'application
 * Un utilisateur administrateur est approuvé
 
+Champs des formulaires de création et de modification :
+
+| Nom            | Remarque                                   |
+| -------------- | ------------------------------------------ |
+| Prénom         | obligatoire                                |
+| Nom            | obligatoire                                |
+| Email          | obligatoire                                |
+| Mot de passe   | obligatoire                                |
+| Approuvé       | accessible par un administrateur seulement |
+| Administrateur | accessible par un administrateur seulement |
+
 Accès : bouton **Utilisateur** du menu
 
 Liste des utilisateurs enregistrés dans l'API.
@@ -99,17 +110,6 @@ Accès : `users/sign_up`
 
 Une fois la création effectuée, le nouvel utilisateur doit se faire approuver par un adminstrateur de l'application. Si ce nouvel utilisateur tente de se connecter sans être approuvé, il sera redirigé vers la partie *écran* de l'application.
 
-Champs du formulaire de la création
-
-| Nom            | Remarque    |
-| -------------- | ----------- |
-| Prénom         | obligatoire |
-| Nom            | obligatoire |
-| Email          | obligatoire |
-| Mot de passe   | obligatoire |
-| Approuvé       | |
-| Administrateur | |
-
 #### Mise à jour
 
 Accès : touché court sur un utilisateur
@@ -121,6 +121,16 @@ Accès : touché long sur un utilisateur ou bouton "supprimer" sur la vue de mod
 ### B. Liées aux Raspberry Pi
 
 Accès : bouton **Raspberry** du menu
+
+Champs des formulaires de création et de modification :
+
+| Nom              | Remarque    |
+| ---------------- | ----------- |
+| Nom              | obligatoire |
+| Adresse IP       | obligatoire |
+| Adresse MAC      | obligatoire |
+| Port de son API  |             |
+| Raspberry Maitre |             |
 
 #### Affichage
 
@@ -142,13 +152,21 @@ Accès : touché court sur un Raspberry
 
 #### Suppression
 
-Accèss : touché long sur un Raspberry ou bouton "supprimer" sur la vue de modification d'un Raspberry
+Accès : touché long sur un Raspberry ou bouton "supprimer" sur la vue de modification d'un Raspberry
 
 ### C. Liées au serveur de reconnaissance vocale SARAH
 
 Le serveur d'hébergement de la reconnaissance vocale SARAH est unique dans l'application. Il n'a pas vocation à être présent plusieurs fois dans l'architecture actuelle du projet. Il ne peut donc être crée ou supprimé depuis l'application Web.
 
 Accès : bouton **?** du menu
+
+Champs du formulaire de modification :
+
+| Nom             | Remarque    |
+| --------------- | ----------- |
+| Adresse IP      | obligatoire |
+| Adresse MAC     | obligatoire |
+| Port de son API | obligatoire |
 
 #### Affichage
 
