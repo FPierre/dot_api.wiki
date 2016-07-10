@@ -33,9 +33,20 @@ Zone haut-droite de l'écran, vide par défaut.
 
 Zone bas-gauche de l'écran.
 
+Cette zone est mise à jour quand la salle de travail de l'entreprise est occupée ou libre. Depuis l'application Web, cette action se fait depuis le [menu des paramètres](https://github.com/FPierre/dot_api/wiki/%5BWeb-app%5D-Dossier-d%27utilisation-%28fr%29/_edit#e-li%C3%A9es-aux-param%C3%A8tres).
+
 ### 4. Liées à l'affichage de la météo
 
-Zone bas-droite de l'écran, qui affiche des informations météorologiques de la ville de Paris.
+Zone bas-droite de l'écran, qui affiche des informations météorologiques du jour courant sur  la ville de Paris.
+
+Cette zone indique les informations suivantes :
+
+* Indication globale du temps (exemple : nuageux, ensoleillé, etc). L'icône associée change en fonction de cette indication
+* La température actuelle en degrés Celsius
+* La température minimum en degrés Celsius
+* La température maximum en degrés Celsius
+
+Ces informations sont mises à jour toutes les 20 minutes, sans rafraichissement d'écran.
 
 ### B. Ecran externe
 
