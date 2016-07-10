@@ -1,79 +1,59 @@
-
-
-
-
-
-
-A TRIER
-
-
-
-
-## Features
-
-### Reminders
-
-* Displayed to the internal screen only
-* Trigger by a date and time
-* Stay to the screen during X minutes
-* All users can create Reminders
-* Created by Android application only
-
-### Memos
-
-* Displayed to the internal screen only
-* Stay to the screen during X minutes
-* All users can create Memos
-* Created by Android application only
-
-## Concepts
-
-### Users
-
-* Two status: Basic and Administrator
-* Created by Android application or Web application by anyone
-* Granted by Administrator by Web application
-* Gives access to Android application
-
-
-
-
-
-
-
-
-
-
 # Dossier d'utilisation de l'application Web
 
-## I. But de l'application
+> Ce document est complémentaire de ceux présentant le projet DOT.
 
-Interagir avec SARAH et les écrans internes et externes par le biais d'une API.
+## I. Objectif de l'application Web
 
-## II. Principes de l'application
+* Interagir avec la reconnaissance vocale SARAH
+* Interagir avec les écrans internes et externes
+* Gérer les utilisateurs enregistrés dans l'API
+* Gérer les Raspberry Pi enregistrés dans l'API
 
-Elle comporte deux parties principales :
+## II. Partie écran
 
-1. La partie *écran* : affiche les informations destinées aux écrans internes et externes.
-2. La partie *application* : fonctionnalités d'interactions avec SARAH et les écrans internes et externes.
+### A. Ecran interne
 
-## III. Informations générales
+* Affiche les informations destinées aux écrans internes dans l'entreprise
+* N'est pas destiné à un affichage mobile (optimisé pour les grands écrans seulement)
+* N'est pas soumis à des restrictions d'accès
 
-L'application Web est [Responsive](https://fr.wikipedia.org/wiki/Site_web_adaptatif), les affichages des différentes parties de l'application peuvent donc différer selon le support d'utilisation.
+### 1. Liées à la carte
 
-Par ailleurs, la partie *écran* de l'application n'est pas destinée à un affichage mobile (optimisée pour les grands écrans seulement).
+Zone haut-gauche de l'écran, qui affiche une carte centrée sur la position des locaux de l'entreprise itnovem.
 
-### Droits et accès
+#### Demande d'itinéraire
 
-La partie *écran* n'est pas soumise à des restrictions d'accès.
+### 2. Liées aux mémos
 
-La partie *application* est soumise à des restrictions d'accès. Un utilisateur y accède par le formulaire de connexion ou le fromulaire d'enrenregistrement.
+Zone haut-droite de l'écran, vide par défaut.
 
-### Menu de l'application
+#### Affichage des mémos
+
+### 3. Liées à l'indicateur de salle
+
+Zone bas-gauche de l'écran.
+
+### 4. Liées à l'affichage de la météo
+
+Zone bas-droite de l'écran, qui affiche des informations météorologiques de la ville de Paris.
+
+### B. Ecran externe
+
+* Affiche les informations destinées aux écrans externes dans l'entreprise
+* N'est pas destiné à un affichage mobile (optimisé pour les grands écrans seulement)
+* N'est pas soumis à des restrictions d'accès
+
+## III. Partie application
+
+* Propose des fonctionnalités d'interactions avec SARAH et les écrans internes et externes.
+* Est [Responsive](https://fr.wikipedia.org/wiki/Site_web_adaptatif), les affichages des différentes parties de l'application peuvent donc différer selon le support d'utilisation.
+* Est soumise à des restrictions d'accès. Un utilisateur y accède par le formulaire de connexion ou le formulaire d'enregistrement.
+
+### A. Menu de l'application
 
 ![](https://github.com/FPierre/dot_api/blob/master/public/documentation/images/menu_large.png)
 
-Le menu est constitué des parties suivantes :
+Le menu est constitué des sections suivantes :
 
 * Informations de l'utilisateur connecté
 * Section utilisateurs
@@ -81,13 +61,17 @@ Le menu est constitué des parties suivantes :
 * Section reconnaissance vocale SARAH
 * Section mémos
 * Section commandes vocales disponibles pour les interactions avec SARAH
-* Section options de comportements de SARAH et des écrans internes et externes
+* Section paramètres de comportements de SARAH et des écrans internes et externes
 * Section crédit du projet DOT
 * Bouton de déconnexion de l'application Web
 
-## IV. Fonctionnalités
+> L'application Web échange des informations avec l'API, tout comme l'application Android. Les modifications des données sur l'une des application a donc des répercussions sur l'autre.
 
 ### A. Liées aux utilisateurs
+
+* Deux status d'utilisateurs : approuvé et administrateur
+* Un nouvel utilisateur doit être approuvé par un administrateur pour accéder à l'application
+* Un utilisateur administrateur est approuvé
 
 Accès : bouton **Utilisateur** du menu
 
@@ -132,7 +116,7 @@ Accès : touché court sur un utilisateur
 
 #### Suppression
 
-Accèss : touché long sur un utilisateur ou bouton "supprimer" sur la vue de modification d'un utilisateur
+Accès : touché long sur un utilisateur ou bouton "supprimer" sur la vue de modification d'un utilisateur
 
 ### B. Liées aux Raspberry Pi
 
@@ -180,6 +164,11 @@ Accès : touché court sur le serveur
 
 ### D. Liées aux mémos
 
+* Proviennent du daemon Twitter ou des utilisateurs connectés à l'application Web ou l'application Android
+* Affichés sur l'écran interne uniquement
+* Restent affichés pendant ? minutes
+* Si une date d'affichage est renseignée à la création, s'affiche à cette date. S'affiche immédiatement sinon
+
 Accès : Bouton **Mémos** du menu
 
 #### Affichage
@@ -188,7 +177,7 @@ Données affichées :
 
 * Titre si présent
 * Nom et prénom de l'utilisateur qui l'a crée
-* Date approximtive de l'affichage
+* Date d'affichage
 
 #### Création
 
@@ -196,4 +185,10 @@ Accès : ![](https://github.com/FPierre/dot_api/blob/master/public/documentation
 
 #### Suppression
 
-### D. Liées aux options
+### E. Liées aux paramètres
+
+* Activer SARAH : active ou désactive la reconnaissance vocale SARAH
+* Activer Twitter : active ou désactive l'affichage des mémos de Twitter sur la partie écran de l'application
+* Activer mémos : active ou désactive l'affichage des mémos sur la partie écran dans l'application
+* Salle de travail occupée : active ou désactive
+* Activer mode client : active ou désactive le mode client pour les écrans externes
