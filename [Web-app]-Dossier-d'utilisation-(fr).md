@@ -129,7 +129,9 @@ Une fois la création effectuée, le nouvel utilisateur doit se faire approuver 
 
 > Droits : utilisateur approuvé et administrateur
 
-Accès : touché court sur un utilisateur
+Accès : touché court sur un utilisateur (administrateur seulement) ou touché court sur la zone utilisateur du menu
+
+![](https://github.com/FPierre/dot_api/blob/master/public/documentation/images/current_user_edit_large.png)
 
 * Un utilisateur approuvé ne peut que modifier ses propres informations
 * Un utilisateur administrateur peut modifier les informations de tous les autres utilisateurs
@@ -248,7 +250,21 @@ Accès : ![](https://github.com/FPierre/dot_api/blob/master/public/documentation
 > Droits : utilisateur approuvé et administrateur
 
 * Activer SARAH : active ou désactive la reconnaissance vocale SARAH
+
+![](https://github.com/FPierre/dot_api/blob/master/public/documentation/images/settings_sarah_large.png)
+
 * Activer Twitter : active ou désactive l'affichage des mémos de Twitter sur la partie écran de l'application
+
+![](https://github.com/FPierre/dot_api/blob/master/public/documentation/images/settings_twitter_large.png)
+
 * Activer mémos : active ou désactive l'affichage des mémos sur la partie écran dans l'application
-* Salle de travail occupée : active ou désactive
+
+![](https://github.com/FPierre/dot_api/blob/master/public/documentation/images/settings_memos_large.png)
+
+* Salle de travail occupée : active ou désactive le mode
+
+![](https://github.com/FPierre/dot_api/blob/master/public/documentation/images/settings_salle_large.png)
+
 * Activer mode client : active ou désactive le mode client pour les écrans externes
+
+![](https://github.com/FPierre/dot_api/blob/master/public/documentation/images/setting_screen_mode_large.png)
