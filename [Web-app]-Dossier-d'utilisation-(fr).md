@@ -33,7 +33,7 @@ Zone haut-droite de l'écran, vide par défaut.
 
 Zone bas-gauche de l'écran.
 
-Cette zone est mise à jour quand la salle de travail de l'entreprise est occupée ou libre. Depuis l'application Web, cette action se fait depuis le [menu des paramètres](https://github.com/FPierre/dot_api/wiki/%5BWeb-app%5D-Dossier-d%27utilisation-%28fr%29/_edit#e-li%C3%A9es-aux-param%C3%A8tres).
+Cette zone est mise à jour quand la salle de travail de l'entreprise est occupée ou libre. Depuis l'application Web, cette action se fait depuis le [menu des paramètres](https://github.com/FPierre/dot_api/wiki/%5BWeb-app%5D-Dossier-d'utilisation-(fr)#e-li%C3%A9es-aux-param%C3%A8tres).
 
 ### 4. Liées à l'affichage de la météo
 
