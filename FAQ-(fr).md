@@ -1,6 +1,6 @@
-**Question** Pourquoi le daemon Twitter est sur l'API et par sur les clients ?
+**Question** Pourquoi le daemon Twitter est sur l'API et pas sur la Web App ?
 
-**Réponse** Pour centraliser l'utilisation des Websockets dans l'API.
+**Réponse** Le daemon 'suit' des utilisateurs de Twitter. Lorsque ces derniers tweetent un message, le daemon envoi ces messages à la Web App, par Websockets. donc C'est pour centraliser l'émission des Websockets sur l'API.
 
 ***
 
