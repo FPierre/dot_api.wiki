@@ -17,11 +17,11 @@
 * N'est pas destiné à un affichage mobile (optimisé pour les grands écrans seulement)
 * N'est pas soumis à des restrictions d'accès
 
-### 1. Liées à la carte
+### 1. Fonctionnalités liées à la carte
 
 Zone haut-gauche de l'écran, qui affiche une carte centrée sur la position des locaux de l'entreprise itnovem.
 
-### 2. Liées aux mémos
+### 2. Fonctionnalités liées aux mémos
 
 Zone haut-droite de l'écran, vide par défaut.
 
@@ -29,13 +29,13 @@ Les mémos de priorité basse (2 et 3) sont affichés dans cette zone.
 
 #### Affichage des mémos
 
-### 3. Liées à l'indicateur de salle
+### 3. Fonctionnalités liées à l'indicateur de salle
 
 Zone bas-gauche de l'écran.
 
 Cette zone est mise à jour quand la salle de travail de l'entreprise est occupée ou libre. Depuis l'application Web, cette action se fait depuis le [menu des paramètres](https://github.com/FPierre/dot_api/wiki/%5BWeb-app%5D-Dossier-d'utilisation-(fr)#e-li%C3%A9es-aux-param%C3%A8tres).
 
-### 4. Liées à l'affichage de la météo
+### 4. Fonctionnalités liées à l'affichage de la météo
 
 Zone bas-droite de l'écran, qui affiche des informations météorologiques du jour courant sur  la ville de Paris.
 
@@ -78,7 +78,7 @@ Le menu est constitué des sections suivantes :
 
 > L'application Web échange des informations avec l'API, tout comme l'application Android. Les modifications des données sur l'une des application a donc des répercussions sur l'autre.
 
-### A. Liées aux utilisateurs
+### B. Fonctionnalités liées aux utilisateurs
 
 * Deux status d'utilisateurs : approuvé et administrateur
 * Un nouvel utilisateur doit être approuvé par un administrateur pour accéder à l'application
@@ -142,7 +142,7 @@ Accès : touché court sur un utilisateur (administrateur seulement) ou touché 
 
 Accès : touché long sur un utilisateur ou bouton "supprimer" sur la vue de modification d'un utilisateur
 
-### B. Liées aux Raspberry Pi
+### C. Fonctionnalités liées aux Raspberry Pi
 
 Accès : bouton **Raspberry** du menu
 
@@ -186,7 +186,7 @@ Accès : touché court sur un Raspberry
 
 Accès : touché long sur un Raspberry ou bouton "supprimer" sur la vue de modification d'un Raspberry
 
-### C. Liées au serveur de reconnaissance vocale SARAH
+### D. Fonctionnalités liées au serveur de reconnaissance vocale SARAH
 
 Le serveur d'hébergement de la reconnaissance vocale SARAH est unique dans l'application. Il n'a pas vocation à être présent plusieurs fois dans l'architecture actuelle du projet. Il ne peut donc être crée ou supprimé depuis l'application Web.
 
@@ -216,7 +216,7 @@ Données affichées :
 
 Accès : touché court sur le serveur
 
-### D. Liées aux mémos
+### E. Fonctionnalités liées aux mémos
 
 * Proviennent du daemon Twitter ou des utilisateurs connectés à l'application Web ou l'application Android
 * Affichés sur l'écran interne uniquement
@@ -245,7 +245,7 @@ Accès : ![](https://github.com/FPierre/dot_api/blob/master/public/documentation
 
 > Droits : utilisateur approuvé et administrateur
 
-### E. Liées aux paramètres
+### F. Fonctionnalités liées aux paramètres
 
 > Droits : utilisateur approuvé et administrateur
 
