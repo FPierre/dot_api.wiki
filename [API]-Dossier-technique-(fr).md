@@ -10,8 +10,18 @@
 
 ## II. Ressources
 
-### A. Utilisateur
+### A. Raspberry Pi
 
-### B. Raspberry Pi
+### B. Reminders
 
-### C. Mémo
+### C. Screens
+
+### D. Settings
+
+### E. Test
+
+### F. Voice commands
+
+### G. Voice recognition server
+
+### H. Weather
