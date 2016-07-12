@@ -25,9 +25,8 @@ Zone haut-gauche de l'écran, qui affiche une carte centrée sur la position des
 
 Zone haut-droite de l'écran, vide par défaut.
 
-Les mémos de priorité basse (2 et 3) sont affichés dans cette zone.
-
-#### Affichage des mémos
+* Les mémos de priorité basse (2 et 3) sont affichés dans cette zone
+* Les mémos de priorité haute (1) sont affichés au dessus de tous les autres éléments de la page, sur la droite de l'écran
 
 ### 3. Fonctionnalités liées à l'indicateur de salle
 
@@ -53,6 +52,11 @@ Ces informations sont mises à jour toutes les 20 minutes, sans rafraichissement
 * Affiche les informations destinées aux écrans externes dans l'entreprise
 * N'est pas destiné à un affichage mobile (optimisé pour les grands écrans seulement)
 * N'est pas soumis à des restrictions d'accès
+
+Selon le mode d'affichage choisi dans le [menu des paramètres](https://github.com/FPierre/dot_api/wiki/%5BWeb-app%5D-Dossier-d'utilisation-(fr)#e-li%C3%A9es-aux-param%C3%A8tres), il peut être en mode :
+
+* Normal : affiche des slides de présentation de l'équipe start'it
+* Client : affiche des slides de présentation de l'entreprise itnovem.
 
 ## III. Partie application
 
