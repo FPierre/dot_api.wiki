@@ -6,6 +6,7 @@
 
 Il a été décidé de centraliser les interactions entre les différents éléments du projet sur une API.
 Cela permet une distribution des fonctionnalités selon les URLs que les clients de l'API utilisent.
+
 Il s’agit d’une API HTTP standard, mais également d’une API Websocket, qui permet à l’application Web de recevoir des informations du serveur en temps réel.
 
 ### B. Architecture
@@ -15,9 +16,13 @@ Il s’agit d’une API HTTP standard, mais également d’une API Websocket, qu
 * Formats de retours des URLs : JSON
 * Architecture : MVC
 
+### C. Librairies et logiciels
+
+### D. API externes
+
 ## II. Ressources
 
-La documentation des ressources de l'API se trouve également à l'URL /apipie de cette dernière.
+La documentation des ressources se trouve également sur l'URL `/apipie` de l'API.
 
 ### A. Raspberry Pi
 
