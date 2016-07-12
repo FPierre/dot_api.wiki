@@ -53,7 +53,7 @@ La documentation des ressources se trouve également sur l'URL `/apipie` de l'AP
 
 ### Diagramme de classes
 
-
+[Lien](https://drive.google.com/file/d/0B7YQAWkZTeZdcjVDd2ZWeGpMMWc/view?usp=sharing)
 
 ### A. Raspberry Pi
 
