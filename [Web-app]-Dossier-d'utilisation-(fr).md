@@ -32,7 +32,7 @@ Zone haut-droite de l'écran, vide par défaut.
 
 Zone bas-gauche de l'écran.
 
-Cette zone est mise à jour quand la salle de travail de l'entreprise est occupée ou libre. Depuis l'application Web, cette action se fait depuis le [menu des paramètres](https://github.com/FPierre/dot_api/wiki/%5BWeb-app%5D-Dossier-d'utilisation-(fr)#e-li%C3%A9es-aux-param%C3%A8tres).
+Cette zone est mise à jour quand la salle de travail de l'entreprise est occupée ou libre. Depuis l'application Web, cette action se fait depuis le [menu des paramètres](https://github.com/FPierre/dot_api/wiki/%5BWeb-app%5D-Dossier-d%27utilisation-%28fr%29/_edit#f-fonctionnalit%C3%A9s-li%C3%A9es-aux-param%C3%A8tres).
 
 ### 4. Fonctionnalités liées à l'affichage de la météo
 
@@ -53,7 +53,7 @@ Ces informations sont mises à jour toutes les 20 minutes, sans rafraichissement
 * N'est pas destiné à un affichage mobile (optimisé pour les grands écrans seulement)
 * N'est pas soumis à des restrictions d'accès
 
-Selon le mode d'affichage choisi dans le [menu des paramètres](https://github.com/FPierre/dot_api/wiki/%5BWeb-app%5D-Dossier-d'utilisation-(fr)#e-li%C3%A9es-aux-param%C3%A8tres), il peut être en mode :
+Selon le mode d'affichage choisi dans le [menu des paramètres](https://github.com/FPierre/dot_api/wiki/%5BWeb-app%5D-Dossier-d%27utilisation-%28fr%29/_edit#f-fonctionnalit%C3%A9s-li%C3%A9es-aux-param%C3%A8tres), il peut être en mode :
 
 * Normal : affiche des slides de présentation de l'équipe start'it
 * Client : affiche des slides de présentation de l'entreprise itnovem.
@@ -152,13 +152,14 @@ Accès : bouton **Raspberry** du menu
 
 Champs des formulaires de création et de modification :
 
-| Nom              | Remarque    |
-| ---------------- | ----------- |
-| Nom              | obligatoire |
-| Adresse IP       | obligatoire |
-| Adresse MAC      | obligatoire |
-| Port de son API  |             |
-| Raspberry Maitre |             |
+| Nom                       | Remarque    |
+| ------------------------- | ----------- |
+| Nom                       | obligatoire |
+| Nom de domaine de son API | obligatoire |
+| Adresse IP de son API     |             |
+| Port de son API           |             |
+| Adresse MAC               | obligatoire |
+| Raspberry Maitre          |             |
 
 #### Affichage
 
@@ -167,8 +168,9 @@ Champs des formulaires de création et de modification :
 Données affichées :
 
 * Nom
-* Adresse IP
+* Adresse IP de son API
 * Adresse MAC
+* Nom de domaine de son API
 * Port de son API
 * Si le Raspberry est "Maitre", c'est à dire qu'il dirige l'allumage des LEDs des portes via les Arduinos
 
@@ -198,11 +200,12 @@ Accès : bouton **?** du menu
 
 Champs du formulaire de modification :
 
-| Nom             | Remarque    |
-| --------------- | ----------- |
-| Adresse IP      | obligatoire |
-| Adresse MAC     | obligatoire |
-| Port de son API | obligatoire |
+| Nom                       | Remarque    |
+| ------------------------- | ----------- |
+| Nom de domaine de son API | obligatoire |
+| Adresse IP de son API     |             |
+| Adresse MAC               | obligatoire |
+| Port de son API           | obligatoire |
 
 #### Affichage
 
@@ -210,8 +213,9 @@ Champs du formulaire de modification :
 
 Données affichées :
 
-* Adresse IP
+* Adresse IP de son API
 * Adresse MAC
+* Nom de domaine de son API
 * Port de son API
 
 #### Mise à jour
