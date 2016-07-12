@@ -241,7 +241,10 @@ Droits : utilisateur approuvé et administrateur
 
 #### Suppression
 
+Accès : bouton "Effacer tout" sur la vue d'affichage des mémos
 Droits : utilisateur approuvé et administrateur
+
+Efface tous les mémos, quelque soit leurs priorités, de l'écran interne
 
 ### F. Fonctionnalités liées aux paramètres
 
