@@ -45,7 +45,7 @@ Cette zone indique les informations suivantes :
 * La température minimum en degrés Celsius
 * La température maximum en degrés Celsius
 
-Ces informations sont mises à jour toutes les 20 minutes, sans rafraichissement d'écran.
+Ces informations sont mises à jour toutes les 20 minutes, sans rafraîchissement d'écran.
 
 ### B. Ecran externe
 
@@ -84,7 +84,11 @@ Le menu est constitué des sections suivantes :
 
 ### B. Fonctionnalités liées aux utilisateurs
 
-* Deux status d'utilisateurs : approuvé et administrateur
+Accès : bouton **Utilisateur** du menu
+
+* Deux statuts d'utilisateurs :
+    1. approuvé
+    2. administrateur
 * Un nouvel utilisateur doit être approuvé par un administrateur pour accéder à l'application
 * Un utilisateur administrateur est approuvé
 
@@ -99,13 +103,11 @@ Champs des formulaires de création et de modification :
 | Approuvé       | accessible par un administrateur seulement |
 | Administrateur | accessible par un administrateur seulement |
 
-Accès : bouton **Utilisateur** du menu
+#### Affichage
 
 Liste des utilisateurs enregistrés dans l'API.
 
-#### Affichage
-
-> Droits : utilisateur approuvé et administrateur
+Droits : utilisateur approuvé et administrateur
 
 Données affichées :
 
@@ -117,23 +119,17 @@ Données affichées :
 
 #### Création
 
-> Droits : utilisateur administrateur
+Droits : utilisateur administrateur
 
-Par un utilisateur connecté :
+* Par un utilisateur administrateur : ![](https://github.com/FPierre/dot_api/blob/master/public/documentation/images/add_btn_small.png) sur la vue des utilisateurs
+* Par le formulaire d'enregistrement de l'application :  `users/sign_up`
 
-Accès : ![](https://github.com/FPierre/dot_api/blob/master/public/documentation/images/add_btn_small.png) sur la vue des utilisateurs
-
-Par le formulaire d'enregistrement de l'application :
-
-Accès : `users/sign_up`
-
-Une fois la création effectuée, le nouvel utilisateur doit se faire approuver par un adminstrateur de l'application. Si ce nouvel utilisateur tente de se connecter sans être approuvé, il sera redirigé vers la partie *écran* de l'application.
+Une fois la création effectuée, le nouvel utilisateur doit se faire approuver par un adminstrateur de l'application. Si ce nouvel utilisateur tente de se connecter sans être approuvé, il sera redirigé vers la partie *écran* interne de l'application.
 
 #### Mise à jour
 
-> Droits : utilisateur approuvé et administrateur
-
 Accès : touché court sur un utilisateur (administrateur seulement) ou touché court sur la zone utilisateur du menu
+Droits : utilisateur approuvé et administrateur
 
 ![](https://github.com/FPierre/dot_api/blob/master/public/documentation/images/current_user_edit_large.png)
 
@@ -142,9 +138,8 @@ Accès : touché court sur un utilisateur (administrateur seulement) ou touché 
 
 #### Suppression
 
-> Droits : utilisateur administrateur
-
 Accès : touché long sur un utilisateur ou bouton "supprimer" sur la vue de modification d'un utilisateur
+Droits : utilisateur administrateur
 
 ### C. Fonctionnalités liées aux Raspberry Pi
 
@@ -163,7 +158,7 @@ Champs des formulaires de création et de modification :
 
 #### Affichage
 
-> Droits : utilisateur approuvé et administrateur
+Droits : utilisateur approuvé et administrateur
 
 Données affichées :
 
@@ -176,27 +171,24 @@ Données affichées :
 
 #### Création
 
-> Droits : utilisateur administrateur
-
 Accès : ![](https://github.com/FPierre/dot_api/blob/master/public/documentation/images/add_btn_small.png) sur la vue des Raspberry Pi
+Droits : utilisateur administrateur
 
 #### Mise à jour
 
-> Droits : utilisateur approuvé et administrateur
-
 Accès : touché court sur un Raspberry
+Droits : utilisateur approuvé et administrateur
 
 #### Suppression
 
-> Droits : utilisateur administrateur
-
 Accès : touché long sur un Raspberry ou bouton "supprimer" sur la vue de modification d'un Raspberry
+Droits : utilisateur administrateur
 
 ### D. Fonctionnalités liées au serveur de reconnaissance vocale SARAH
 
 Le serveur d'hébergement de la reconnaissance vocale SARAH est unique dans l'application. Il n'a pas vocation à être présent plusieurs fois dans l'architecture actuelle du projet. Il ne peut donc être crée ou supprimé depuis l'application Web.
 
-Accès : bouton **?** du menu
+Accès : bouton **SARAH** du menu
 
 Champs du formulaire de modification :
 
@@ -209,7 +201,7 @@ Champs du formulaire de modification :
 
 #### Affichage
 
-> Droits : utilisateur approuvé et administrateur
+Droits : utilisateur approuvé et administrateur
 
 Données affichées :
 
@@ -220,9 +212,8 @@ Données affichées :
 
 #### Mise à jour
 
-> Droits : utilisateur approuvé et administrateur
-
 Accès : touché court sur le serveur
+Droits : utilisateur approuvé et administrateur
 
 ### E. Fonctionnalités liées aux mémos
 
@@ -235,7 +226,7 @@ Accès : Bouton **Mémos** du menu
 
 #### Affichage
 
-> Droits : utilisateur approuvé et administrateur
+Droits : utilisateur approuvé et administrateur
 
 Données affichées :
 
@@ -245,17 +236,16 @@ Données affichées :
 
 #### Création
 
-> Droits : utilisateur approuvé et administrateur
-
 Accès : ![](https://github.com/FPierre/dot_api/blob/master/public/documentation/images/add_btn_small.png) sur la vue des mémos
+Droits : utilisateur approuvé et administrateur
 
 #### Suppression
 
-> Droits : utilisateur approuvé et administrateur
+Droits : utilisateur approuvé et administrateur
 
 ### F. Fonctionnalités liées aux paramètres
 
-> Droits : utilisateur approuvé et administrateur
+Droits : utilisateur approuvé et administrateur
 
 | Action          | Description                                        | Capture d'écran                |
 | --------------- |----------------------------------------------------| -----------------------------  |
