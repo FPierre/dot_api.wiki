@@ -18,11 +18,42 @@ Il s’agit d’une API HTTP standard, mais également d’une API Websocket, qu
 
 ### C. Librairies et logiciels
 
+#### Redis
+
+L'implémentation des Websockets dans Ruby en Rails requiert un système de Queue. Il permet de différer de manière asynchrone les appels entre clients et serveur Webscoket.
+
+Redis est une solution technique éprouvée, qui se met en place sans difficulté.
+
+#### Sidekiq
+
+Pour rappel, le déclenchement d'un Reminder peut être fait selon 2 modes. A la création, si
+
+1. l'attribut `displayed_at` est renseigné, le Reminder sera affiché à cette date
+2. l'attribut `displayed_at` n'est pas renseigné, le Reminder sera affiché immédiatement
+
+Le premier mode requiert un système de déclenchement à un instant donné (`displayed_at` en l'occurence). Ce système est assuré par le logiciel Sidekiq. Basé sur Redis, il offre une interface de programmation pour permettre le mode de déclenchement.
+
 ### D. API externes
+
+#### OpenWeatherMap
+
+L'application Web affiche la météo. Elle est mise à jour toutes les 20 minutes grâce à un CRON système. Ces mises à jour sont communiquées à l'application Web en Websocket, ce qui évite le rechargement de la page.
+
+C'est l'API [OpenWeatherMap](http://openweathermap.org/) qui permet de récupérer les informations météorologiques. L'API y accède grâce à la gem [open-weather](https://github.com/coderhs/ruby_open_weather_map). Elle offre une couche d'abstraction pour consulter facilement l'API.
+
+#### Twitter
+
+L'API peut suivre de personnes sur Twitter. Lorsqu'une personne suivie tweet, l'API Twitter prévient l'API DOT. Cette dernière est donc en mesure de communiquer le contenu du tweet à l'application Web, en Websocket.
+
+C'est un daemon Ruby qui gère cette reception du tweet et son envoi sur l'application Web.
 
 ## II. Ressources
 
 La documentation des ressources se trouve également sur l'URL `/apipie` de l'API.
+
+### Diagramme de classes
+
+
 
 ### A. Raspberry Pi
 
